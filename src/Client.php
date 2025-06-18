@@ -316,7 +316,7 @@ class Client
      */
     public function getCertificate(Order $order): Certificate
     {
-        $privateKey = Helper::getNewKey($this->getOption('key_length', 4096));
+        $privateKey = Helper::getNewECKey();
         $csr = Helper::getCsr($order->getDomains(), $privateKey);
         $der = Helper::toDer($csr);
 

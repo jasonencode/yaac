@@ -46,6 +46,17 @@ class Helper
         return $dateTime;
     }
 
+    public static function getNewECKey(): string
+    {
+        $key = openssl_pkey_new([
+            'private_key_type' => OPENSSL_KEYTYPE_EC,
+            'curve_name' => 'secp384r1',
+        ]);
+        openssl_pkey_export($key, $pem);
+
+        return $pem;
+    }
+
     /**
      * Get a new key
      *
