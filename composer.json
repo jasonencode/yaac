@@ -1,16 +1,8 @@
 {
-  "name": "afosto/yaac",
+  "name": "jason/yaac",
   "description": "Yet Another ACME client: a decoupled LetsEncrypt client",
   "type": "package",
-  "keywords": [
-    "afosto",
-    "lets",
-    "acme",
-    "acmev2",
-    "v2",
-    "encrypt",
-    "letsencrypt"
-  ],
+  "keywords": [],
   "homepage": "https://afosto.com",
   "license": "Apache-2.0",
   "authors": [
